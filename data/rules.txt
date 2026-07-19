@@ -1,0 +1,12 @@
+Groceries: sheng siong, ntuc, fairprice, cold storage
+Dining: restaurant, cafe, coffee, food panda, grabfood
+Transport: grab, gojek, tada, mrt, smrt, sbs, shell, bus
+Housing: rent, mortgage, property, apartment, hdb
+Utilities: electric, water, internet, broadband, phone, utility, telecoms
+Insurance: insurance, prudential, aia
+Healthcare: clinic, hospital, pharmacy, medical, dental, polyclinic
+Shopping: amazon, shopee, lazada, store
+Entertainment: netflix, spotify, steam, game
+Travel: air, hotel, booking, agoda, expedia, flight
+Transfer: transfer, fast, giro
+Investment: broker, investment, robinhood, fidelity, vanguard

@@ -1,0 +1,17 @@
+[project]
+name = "pennywise"
+version = "0.1.0"
+description = "Personal finance tracker by uploading monthly bank statements."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "streamlit>=1.37.0",
+  "pandas>=2.2.0",
+  "plotly>=5.23.0",
+  "kaleido>=0.2.1",
+  "pdfplumber>=0.11.0",
+  "pymupdf>=1.24.9",
+  "pytesseract>=0.3.13",
+  "python-dateutil>=2.9.0",
+  "ruff>=0.15.15"
+]
