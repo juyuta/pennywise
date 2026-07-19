@@ -76,3 +76,19 @@ OCR is optional but recommended for scanned or consolidated statements that do n
 
 - `pyproject.toml` now holds the dependency list.
 - Run `uv sync` again after changing dependencies to refresh the environment.
+
+## Build Windows exe (Nuitka)
+
+Use the provided PowerShell build script:
+
+```powershell
+./scripts/build_exe.ps1
+```
+
+The output is created under `dist/pennywise.exe` with required runtime files.
+Then run the exe from the `dist` folder.
+
+Notes:
+
+- First build may take longer because Nuitka sets up compiler tooling.
+- If you do not already have Visual Studio C++ Build Tools installed, Nuitka prompts to install required components.

@@ -15,3 +15,8 @@ dependencies = [
   "python-dateutil>=2.9.0",
   "ruff>=0.15.15"
 ]
+
+[project.optional-dependencies]
+build = [
+  "nuitka>=2.7.12"
+]
